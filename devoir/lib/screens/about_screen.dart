@@ -15,6 +15,7 @@ class AboutScreen extends StatelessWidget {
             title: Text('Adresse'),
             subtitle: Text('12 rue du Commerce, Dakar'),
           ),
+
           ListTile(
             leading: Icon(Icons.access_time),
             title: Text('Horaires'),
